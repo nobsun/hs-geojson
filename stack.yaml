@@ -5,7 +5,7 @@ packages:
 
 extra-deps: []
 
-resolver: lts-24.9
+snapshot: lts-24.68
 
 flags:
   aeson:
